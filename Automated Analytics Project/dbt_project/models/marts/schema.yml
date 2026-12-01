@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: mart_executive_revenue
+    description: "Certified Gold table powering executive revenue dashboards and automated anomaly alerts."
+    columns:
+      - name: order_date
+        tests:
+          - unique
+          - not_null
+      - name: total_net_revenue
+        tests:
+          - not_null
